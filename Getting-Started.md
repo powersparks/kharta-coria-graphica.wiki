@@ -5,7 +5,7 @@ This project is a [Telligent](https://www.telligent.com/) Community plugin, and 
 
 ## The Basics
 1. Get [Telligent Community](https://community.telligent.com/)
-1. Install the web site, configure, and learn how to [develope](https://community.telligent.com/developers/) community
+1. Install the web site, configure, and learn how to [develop](https://community.telligent.com/developers/) community
 1. Using Visual Studio 2015, get this [GitHub](https://github.com/powersparks/kharta-coria-graphica) project, and update your references to Community libraries, update Server references to your own server, in the "app.config" and build the solution.
 1. Turn off the IIS web site then copy the project's "bin/debug/*.dll" to the Telligent Community web site.
 1. Add the "app.config" connection string to the "connectionStrings.config" file
