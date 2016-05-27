@@ -5,5 +5,12 @@ This project is a [Telligent](https://www.telligent.com/) Community plugin, and 
 
 ## The Basics
 1. Get [Telligent Community](https://community.telligent.com/)
-1. Install, configure, and learn for [developers](https://community.telligent.com/developers/)
-1. Using Visual Studio 2015, get the project, and references to community libraries, and build it. 
+1. Install the web site, configure, and learn how to [develope](https://community.telligent.com/developers/) community
+1. Using Visual Studio 2015, get this [GitHub](https://github.com/powersparks/kharta-coria-graphica) project, and update your references to Community libraries, update Server references to your own server, in the "app.config" and build the solution.
+1. Turn off the IIS web site then copy the project's "bin/debug/*.dll" to the Telligent Community web site.
+1. Add the "app.config" connection string to the "connectionStrings.config" file
+1. Copy the project's "bin/debug/*.dll" and connectionStrings.config to the JobService (created as part of your setup of the site)
+1. Create the Sql Server Database, call it "Kharta"
+1. Start your server web site, Enable the Kharta Extension
+1. Your ready to start using or modifying the Kharta Solution.
+
