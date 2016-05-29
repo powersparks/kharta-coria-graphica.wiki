@@ -1,1 +1,7 @@
-This is a home page
+# Welcome
+If you are a Developer trying to figure out how to transform an otherwise normal group of individuals into a Creative Community of Wizards, Heroes, or Rock Stars in your [https://www.telligent.com/products/telligent-community/](Telligent Community) (TC Platform) web site, this open source project is for you, Kharta Coria Graphica (KCG).
+## Forward
+Before addressing what the KCG project's purpose, highlighting the TC Platform architecture is necessary.  The TC Platform uses first, individual user profiles, which form a source for Groupings of like minded individuals, or at least we can hope for a community with a common goal. The group has autonomy for creating content, which is an important distinction and often "control freaks" overlook the need for some measure of chaos.  Access and rights to create and change content is established by a group owner, using privileges within by categories based on roles. Second, TC Platform provides content creation using Blogs, Forums, Wikis, and Media Galleries. All of these provide a textual UI for styling and grooming, releasing ideas, as well as, hosting content in many data formats. Third, enhanced discover-ability, which is really exceptional, using indexing, searching, notifications, and hinting to get users the information they need. Using my own artistic license, the fourth is socializing which uses reputation and gamification to establish context between individuals. Socializing also includes the ability to "chat" and send messages between friends.   
+
+## Purpose
+What does the KCG project enhance within the TC Platform, and how will it empower a community to draw out successful collaboration?  
