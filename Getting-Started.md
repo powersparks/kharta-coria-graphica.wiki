@@ -1,8 +1,5 @@
 # Welcome to the KCG wiki!
-
-This project is a [Telligent](https://www.telligent.com/) Community plugin, and you can learn about the 9.0 Content model [here:](https://community.telligent.com/training/w/developer90/52421/defaultwikipage)
-![Content Model](https://community.telligent.com/cfs-file/__key/communityserver-wikis-components-files/00-00-00-07-14/Content-Model.png)
-
+What is the best way to learn what the KCG project is about? 
 ## The Basics
 1. Get [Telligent Community](https://community.telligent.com/)
 1. Install the web site, configure, and learn how to [develop](https://community.telligent.com/developers/) community
@@ -13,4 +10,8 @@ This project is a [Telligent](https://www.telligent.com/) Community plugin, and 
 1. Create the Sql Server Database, call it "Kharta"
 1. Start your server web site, Enable the Kharta Extension
 1. Your ready to start using or modifying the Kharta Solution.
+
+This project is a [Telligent](https://www.telligent.com/) Community plugin, and you can learn about the 9.0 Content model [here:](https://community.telligent.com/training/w/developer90/52421/defaultwikipage)
+![Content Model](https://community.telligent.com/cfs-file/__key/communityserver-wikis-components-files/00-00-00-07-14/Content-Model.png)
+
 
