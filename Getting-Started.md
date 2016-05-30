@@ -12,6 +12,7 @@ What is the best way to figure out to use or contribute to the KCG project? To g
 1. Your ready to start using or modifying the Kharta Solution.
 
 This project is a [Telligent](https://www.telligent.com/) Community plugin, and you can learn about the TC Platform 9.0 Content Model [here:](https://community.telligent.com/training/w/developer90/52421/defaultwikipage)
+
 ![Content Model](https://community.telligent.com/cfs-file/__key/communityserver-wikis-components-files/00-00-00-07-14/Content-Model.png)
 
 ## Using The KCG Extensions
