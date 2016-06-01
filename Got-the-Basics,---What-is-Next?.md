@@ -3,7 +3,7 @@ If you have the basics, you may be wondering what's next? Or, how to contribute?
 A considerable amount of tasks are needed, but the awesome thing is, Telligent has already laid out the way forward in other Open Source projects, e.g. [Big Social Polling Application](https://github.com/Telligent/Telligent-Community-Samples/tree/master/applications/Polling2013) or [Links Application](https://community.telligent.com/training/w/developer90/52446/creating-custom-applications-and-content#Why_create_custom_applications_and_content)
 
 ## Containers
-You may notice the project has Containers (ontology), however, the Applications are part of the Telligent's Groups Containers.  How custom Containers are used within the context of Telligent Communities is not very clear... only something should be used to manage sources and api's across the entire site.  The need for a Container may already be inherent with the Administration Panels... which are vastly improved from 8.x to 9.x control panels.  This may just be vestigial component... and may just be absorbed into the administration panel.
+You may notice the project has Containers (ontology), while, the Applications are part of the Telligent's Groups Containers.  How custom Containers are used within the context of Telligent Communities is not very clear, tools may be needed to manage sources and support for api's across the entire site.  The need for a Container may already be inherent with the Administration Panels; an important improved from 8.x to 9.x over the old control panels.  This may just be vestigial component... and may just be absorbed into the administration panel.
 
 ## Applications
 todo
