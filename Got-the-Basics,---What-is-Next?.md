@@ -12,11 +12,11 @@ Another example, consider government spending or costs for data and applications
 ### Operational Security
 Finally, operational security is a plan to prevent the release of information having a mission critical impact for the success of an operation. Likewise, it is a plan for timely acquisition of information to improve decision making to ensure operational success.  Ontology containers provide actionable metadata to identify critical data gaps, as well as, intersections.
  
-## Applications
+## Vision: Applications
 todo
-## Containers
+## Vision: Content
 todo
-## Core Services
+## Vision: Core Services
 todo
 ### Search (or using Solr)
 ### Notification and Chat
